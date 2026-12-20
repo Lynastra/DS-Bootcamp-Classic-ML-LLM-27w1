@@ -1,0 +1,19 @@
+# окружение и IDE
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+
+# данные соревнования (большие, в репозиторий не кладём)
+train.csv
+test.csv
+train.csv.gz
+test.csv.gz
+sample_submission.csv
+data/
+
+# промежуточные результаты и ответы
+cache/
+submission.csv
+submission-top10.txt
